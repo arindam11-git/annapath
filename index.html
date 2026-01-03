@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AnnaPath – AI Ingredient Health Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="brand">
+      <img src="assets/logo1.png" alt="AnnaPath logo" class="logo">
+      <span class="brand-name">AnnaPath</span>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Understand What You Eat 🌿</h1>
+      <p>
+        AnnaPath helps you decode ingredients and understand
+        whether a product is suitable for your health.
+      </p>
+      <button class="primary-btn">Analyze Ingredients</button>
+    </div>
+    <div class="hero-image">
+      <img src="assets/hero.png" alt="Ingredient analysis illustration">
+    </div>
+  </section>
+
+  <!-- AFTER HERO SECTION -->
+  <section class="after-hero">
+    <div class="after-hero-image">
+      <img src="assets/afterhero.svg" alt="How AnnaPath works">
+    </div>
+    <div class="after-hero-text">
+      <h2>🧠 How AnnaPath Helps You</h2>
+      <p>
+        Food labels are confusing. Scientific names make it harder.
+        AnnaPath uses AI to explain ingredients in simple language
+        and highlights what matters for <strong>you</strong>.
+      </p>
+    </div>
+  </section>
+
+  <!-- ANALYZER SECTION -->
+  <section class="analyzer">
+    <h2>🧾 Analyze Ingredients</h2>
+
+    <textarea id="ingredients" placeholder="Paste ingredients here..."></textarea>
+
+    <select id="health">
+      <option disabled selected>🎯 Who is this food for?</option>
+      <option>General</option>
+      <option>Diabetes</option>
+      <option>High Blood Pressure</option>
+      <option>Allergy</option>
+    </select>
+
+    <button class="primary-btn" onclick="analyze()">🔍 Analyze</button>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="results" id="results">
+    <h2>📊 AI Insight</h2>
+
+    <div class="result safe">
+      <img src="assets/shield-check.svg" alt="Safe">
+      <div>
+        <h4>Citric Acid ✅</h4>
+        <p>Generally safe when consumed in normal quantities.</p>
+      </div>
+    </div>
+
+    <div class="result warning">
+      <img src="assets/triangle-alert.svg" alt="Warning">
+      <div>
+        <h4>Aspartame ⚠️</h4>
+        <p>May not be suitable for people with diabetes.</p>
+      </div>
+    </div>
+
+    <div class="result danger">
+      <img src="assets/x.svg" alt="Avoid">
+      <div>
+        <h4>Trans Fat ❌</h4>
+        <p>Linked to heart health risks. Best avoided.</p>
+      </div>
+    </div>
+
+    <p class="uncertainty">🤔 AI note: Effects depend on quantity and individual health conditions.</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      AnnaPath is for educational purposes only.  
+      Always consult a healthcare professional.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
